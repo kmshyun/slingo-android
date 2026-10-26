@@ -1,0 +1,25 @@
+# ---- Android / Gradle 표준 ----
+*.iml
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# ---- IDE ----
+.idea/
+.DS_Store
+
+# ---- 빌드 산출물 / 배포물 ----
+*.apk
+*.aab
+*.ap_
+*.dex
+app/release/
+app/debug/
+
+# ---- 대용량 아카이브 (저장소에서 제외) ----
+Archive.zip
+*.zip
