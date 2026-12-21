@@ -15,7 +15,7 @@ import kotlin.math.tanh
 /**
  * susi.py 의 BiLSTMClassifier 를 순수 Kotlin 으로 재현한 추론 엔진.
  *
- * best_lstm.pt(2층 양방향 LSTM, hidden=192, input=139, 20클래스) 의 가중치를
+ * best_lstm.pt(2층 양방향 LSTM, hidden=192, input=139, 클래스 수는 sign_model.json 의 labels) 의 가중치를
  * assets/sign_lstm.bin(raw float32) + assets/sign_model.json(라벨/설정/검증값) 로
  * 미리 추출해 두었고, 여기서 그대로 로드해 forward 를 계산한다.
  *
