@@ -32,10 +32,6 @@ CameraX 프레임 → MediaPipe Tasks (hand_landmarker / pose_landmarker)
 | `Notifier.kt` | 학습 알림 |
 | `AppState.kt` | 학습 기록, 티어, 오답 저장 |
 
-## 결과
-
-스마트폰 전면 카메라 환경에서 제시 단어를 **87%** 정확도로 인식했습니다. 처음에는 웹캠 데이터로 학습한 모델이 앱에서 불안정했고, 모바일 환경에서 데이터셋을 다시 만들어 재학습해 해결했습니다.
-
 ## 빌드
 
 Android Studio에서 열어 실행합니다. 카메라 권한이 필요합니다. minSdk 24, targetSdk 36, Kotlin + Jetpack Compose.
